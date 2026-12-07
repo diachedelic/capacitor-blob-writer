@@ -208,6 +208,7 @@ button.onclick = function () {
 };
 document.body.append(button);
 document.body.append(output);
+document.body.style.paddingTop = "50px"; // avoid status bar
 run_tests().catch(function (err) {
     console.error(err);
     log(err.message);

@@ -115,10 +115,8 @@ Different versions of the plugin support different versions of Capacitor:
 | Capacitor  | Plugin |
 |------------|--------|
 | v2         | v0.2   |
-| v3         | v1     |
-| v4         | v1     |
-| v5         | v1     |
-| v6         | v1     |
+| v3-v8      | v1     |
+| v9+        | v2     |
 
 Read the documentation for v0.2 [here](https://github.com/diachedelic/capacitor-blob-writer/tree/0.2.x). See the changelog below for breaking changes.
 
@@ -213,6 +211,11 @@ The following benchmarks compare the performance and stability of `Filesystem.wr
 - [1] `DOMException: The serialized keys and/or value are too large`
 
 ## Changelog
+
+### v2.0.0
+- BREAKING: Requires Capacitor v9. Use v1 for Capacitor v3 to v8.
+- BREAKING: The minimum supported iOS version is now 16, and the minimum Android SDK is now 26.
+- Adds support for Capacitor v9.
 
 ### v1.1.20
 - Adds support for Capacitor v8.

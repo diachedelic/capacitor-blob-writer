@@ -3,7 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "CapacitorBlobWriter",
-    platforms: [.iOS(.v12)],
+    platforms: [.iOS(.v16)],
     products: [
         .library(
             name: "CapacitorBlobWriter",
@@ -12,8 +12,8 @@ let package = Package(
     ],
     dependencies: [
         .package(
-            url: "https://github.com/ionic-team/capacitor-swift-pm.git",
-            "7.0.0"..<"99.0.0"
+            url: "https://github.com/ionic-team/capacitor.git",
+            from: "9.0.0"..<"99.0.0"
         ),
         .package(
             url: "https://github.com/ubiregiinc/GCDWebServer.git",
@@ -24,8 +24,7 @@ let package = Package(
         .target(
             name: "BlobWriterPlugin",
             dependencies: [
-                .product(name: "Capacitor", package: "capacitor-swift-pm"),
-                .product(name: "Cordova", package: "capacitor-swift-pm"),
+                .product(name: "Capacitor", package: "capacitor"),
                 .product(name: "GCDWebServers", package: "GCDWebServer")
             ],
             path: "ios/Plugin/Swift"
