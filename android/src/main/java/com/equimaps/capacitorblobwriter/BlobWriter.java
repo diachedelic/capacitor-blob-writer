@@ -3,16 +3,16 @@ package com.equimaps.capacitorblobwriter;
 import android.util.Log;
 
 import com.getcapacitor.JSObject;
-import com.getcapacitor.NativePlugin;
 import com.getcapacitor.Plugin;
 import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
+import com.getcapacitor.annotation.CapacitorPlugin;
 
 import java.io.File;
 import java.io.IOException;
 import java.util.Random;
 
-@NativePlugin()
+@CapacitorPlugin(name = "BlobWriter")
 public class BlobWriter extends Plugin {
     private BlobWriterServer server = null;
 
