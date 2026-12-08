@@ -12,8 +12,8 @@ let package = Package(
     ],
     dependencies: [
         .package(
-            url: "https://github.com/ionic-team/capacitor.git",
-            from: "9.0.0"..<"99.0.0"
+            name: "capacitor-ios",
+            path: "example/ios/App/CapApp-SPM/symlinks/capacitor-ios"
         ),
         .package(
             url: "https://github.com/ubiregiinc/GCDWebServer.git",
@@ -24,7 +24,7 @@ let package = Package(
         .target(
             name: "BlobWriterPlugin",
             dependencies: [
-                .product(name: "Capacitor", package: "capacitor"),
+                .product(name: "Capacitor", package: "capacitor-ios"),
                 .product(name: "GCDWebServers", package: "GCDWebServer")
             ],
             path: "ios/Plugin/Swift"
