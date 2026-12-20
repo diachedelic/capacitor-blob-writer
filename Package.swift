@@ -12,9 +12,9 @@ let package = Package(
     ],
     dependencies: [
         .package(
-            name: "capacitor-ios",
-            path: "example/ios/App/CapApp-SPM/symlinks/capacitor-ios"
-        ),
+            url: "https://github.com/ionic-team/capacitor.git",
+            "9.0.0"..<"99.0.0"
+        )
         .package(
             url: "https://github.com/ubiregiinc/GCDWebServer.git",
             revision: "a206ce627d5a612494e1d0b77b14ccfd582c528e"
